@@ -1,0 +1,5 @@
+main {
+  min-height: 80vh; /* Para que el footer siempre esté abajo */
+  padding: 20px;
+  background-color: #f4f7f6;
+}

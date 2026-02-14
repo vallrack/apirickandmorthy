@@ -1,0 +1,10 @@
+<div class="contenedor">
+  <div class="card" *ngFor="let p of personajes">
+    <img [src]="p.image" [alt]="p.name">
+    <div class="info">
+      <h3>{{ p.name }}</h3>
+      <p><b>Especie:</b> {{ p.species }}</p>
+      <p><b>Estado:</b> {{ p.status }}</p>
+    </div>
+  </div>
+</div>
